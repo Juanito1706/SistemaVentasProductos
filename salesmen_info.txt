@@ -1,0 +1,3 @@
+CC;1001026882;Juan;Perez
+CC;20879622;mariana;Iglesias
+CC;10089762154;Sofia;Rojas
